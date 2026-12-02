@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For My Riyaaaa 🎀</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+
+    <div id="loader">
+        <div class="loading-heart">💗</div>
+        <h2>Making something cutee for youuu</h2>
+        <p>Just for my princess riyaa 🎀</p>
+    </div>
+
+    <!-- Floating Decorations -->
+
+    <div id="particles"></div>
+
+    <!-- Music -->
+
+    <audio id="music" loop preload="none">
+        <source src="song/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="musicBtn" class="music-btn">
+        ♫ Play our song
+    </button>
+
+    <!-- Welcome Section -->
+
+    <section class="hero">
+
+        <div class="little-label">
+            🎀 A LITTLE GIFT FOR MY FAVOURITE GIRL
+        </div>
+
+        <div class="teddy">🧸</div>
+
+        <h1>Hiii, my Riya!</h1>
+
+        <h2>Welcome to your little little present♡</h2>
+
+        <p>
+            I made this tiny lil site just for you, because someone as adorable
+            as you deserves adorable things obviously hehe.
+        </p>
+
+        <button onclick="openSurprise()">
+            Open your cute lil surprise 💌
+        </button>
+
+        <a href="#memories" class="scroll-link">
+            there's more my pretty lil girl ↓
+        </a>
+
+    </section>
+
+    <!-- Photo Gallery -->
+
+    <section id="memories" class="section">
+
+        <div class="section-label">CHAPTER ONE ♡</div>
+
+        <h2>My favourite pictures</h2>
+
+        <p class="subtitle">
+            A few little moments that make my heart happy and i keep coming back to hehe.
+        </p>
+
+        <div class="gallery">
+
+            <div class="polaroid">
+                <img src="images/pic1.jpg" alt="My favourite smile">
+                <p>My favourite smile ♡</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="images/pic2.jpg" alt="Pretty girl">
+                <p>Pretty girl 🎀</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="images/pic3.jpg" alt="My little sunshine">
+                <p>My little sunshine ☀️</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="images/pic4.jpg" alt="Favourite human">
+                <p>Favourite human 🫶</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="images/pic5.jpg" alt="My Riya">
+                <p>My Riyaaaa forever 💗</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Cute Messages -->
+
+    <section class="section">
+
+        <div class="section-label">CHAPTER TWO ♡</div>
+
+        <h2>Little reminders for you</h2>
+
+        <div class="message-card">
+
+            <div class="card-icon">💌</div>
+
+            <p id="messageText">
+                You make me smile like an idiottt.
+            </p>
+
+            <button onclick="nextMessage()">
+                Another little note ♡
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Virtual Hug -->
+
+    <section class="section">
+
+        <div class="section-label">CHAPTER THREE ♡</div>
+
+        <h2>umm Missing me?</h2>
+
+        <div class="hug-card">
+
+            <div id="hugTeddy">🧸</div>
+
+            <p>
+                Here's a little hug for whenever
+                my princess needs one and im far away.
+            </p>
+
+            <button onclick="sendHug()">
+                Give me a hug 🫂
+            </button>
+
+            <p id="hugCount">
+                Hugs received: 0
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Final Surprise -->
+
+    <section class="ending">
+
+        <div class="section-label">ONE LASTTTTT THING ♡</div>
+
+        <div class="ending-heart">💝</div>
+
+        <h2>For my favouriteee girl</h2>
+
+        <p>
+            On your happiest days, your difficult days,
+            and all the ordinary days in between,
+            I hope you always remember how special
+            you are to me, and ill always be there by your side 
+            no matter what.
+        </p>
+
+        <button onclick="finalSurprise()">
+            One last lil surprise 🎁
+        </button>
+
+        <footer>
+            Made with all my heart and a lil ai hehe , only for Riya 🎀
+            <br>
+            From your favourite idiot ♡
+        </footer>
+
+    </section>
+
+    <!-- Message Popup -->
+
+    <div id="popup" class="overlay"
+         role="dialog" aria-modal="true"
+         aria-labelledby="popupTitle" hidden>
+
+        <div class="popup-card">
+
+            <button class="close-btn"
+                    onclick="closePopup()"
+                    aria-label="Close">
+                ×
+            </button>
+
+            <div id="popupEmoji">💗</div>
+
+            <h2 id="popupTitle">Hiii Riya!</h2>
+
+            <p id="popupText"></p>
+
+            <button onclick="closePopup()">
+                Hehe, okayyy ♡
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Fullscreen Photo Viewer -->
+
+    <div id="lightbox" class="overlay" hidden>
+
+        <button class="photo-close"
+                onclick="closePhoto()"
+                aria-label="Close photo">
+            ×
+        </button>
+
+        <img id="fullPhoto" alt="Our memory">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
